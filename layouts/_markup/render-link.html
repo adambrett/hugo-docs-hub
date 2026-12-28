@@ -1,0 +1,7 @@
+{{- $url := .Destination -}}
+{{- $parsed := urls.Parse $url -}}
+{{- if and (not $parsed.IsAbs) (not $parsed.Host) (hasSuffix $parsed.Path ".md") -}}
+  {{- $url = relref .Page $url -}}
+{{- end -}}
+<a href="{{ $url }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- /* Keep whitespace around inline links in the Markdown source. */ -}}

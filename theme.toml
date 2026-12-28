@@ -1,0 +1,13 @@
+name = "Hugo Docs Hub"
+license = "BSD-3-Clause"
+licenselink = "https://github.com/adambrett/hugo-docs-hub/blob/main/LICENSE"
+description = "A Hugo theme for documentation sites with grouped navigation and full-text search."
+homepage = "https://github.com/adambrett/hugo-docs-hub"
+demosite = "https://adambrett.github.io/hugo-docs-hub/"
+min_version = "0.173.1"
+tags = ["documentation", "responsive", "search"]
+features = ["hugo modules", "full-text search", "table of contents"]
+
+[author]
+  name = "Adam Brett"
+  homepage = "https://adbr.me/"
