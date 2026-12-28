@@ -12,7 +12,7 @@ endif
 
 # Variables
 HUGO_PORT     ?= 1313
-HUGO_BASEURL  ?= https://adambrett.github.io/hugo-docs-hub/
+HUGO_BASEURL  ?= https://hugo-docs-hub.adbr.dev/
 HUGO_CACHEDIR ?= ${CURDIR}/.hugo_cache
 
 # Applications

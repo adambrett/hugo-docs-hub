@@ -1,7 +1,7 @@
 # Hugo Docs Hub
 
 Hugo Docs Hub is a Hugo Module theme for technical documentation.
-[Browse the example](https://adambrett.github.io/hugo-docs-hub/) or
+[Browse the example](https://hugo-docs-hub.adbr.dev/) or
 press `/` on any page of the example to search the guides.
 
 Write each guide in Markdown. The same titles, groups and weights that

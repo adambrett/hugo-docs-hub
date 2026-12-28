@@ -1,4 +1,4 @@
-baseURL = "https://adambrett.github.io/hugo-docs-hub/"
+baseURL = "https://hugo-docs-hub.adbr.dev/"
 title = "Docs Hub"
 locale = "en-GB"
 disableKinds = ["taxonomy", "term", "rss"]
