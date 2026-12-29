@@ -1,0 +1,5 @@
+[module.hugoVersion]
+  min = "0.173.1"
+
+[params.docs]
+  repositoryLabel = "GitHub"
